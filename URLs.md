@@ -1,22 +1,22 @@
-|画面名 |開発環境 |本番環境 |備考 |
-|---|---|---|---|
-|管理サイト |http://127.0.0.1:8000/admin/ | |ログインは`is_staff`権限が必要 |
-|||||
-|ログイン |http://127.0.0.1:8000/accounts/login/ | | |
-|ログアウト |http://127.0.0.1:8000/accounts/logout/ | | |
-|パスワード変更 |http://127.0.0.1:8000/accounts/password_change/ | | |
-|||||
-|ホーム |http://127.0.0.1:8000/ | | |
-|放送詳細 |http://127.0.0.1:8000/[airId] | |関連する何卒一覧を表示<br>自身が作成した何卒は削除可 |
-|何卒一覧 |http://127.0.0.1:8000/n/ | |自身が作成した何卒は削除可 |
-|何卒作成 |http://127.0.0.1:8000/n/create/ | |複数画面に分けた方がいいかも |
-|何卒修正 |http://127.0.0.1:8000/n/update/ | | |
-|リスナー一覧 |http://127.0.0.1:8000/user/ | | |
-|リスナー詳細 |http://127.0.0.1:8000/user/[userId]/ | | |
-|||||
-|放送局一覧 |http://127.0.0.1:8000/broadcaster/ | | |
-|放送局詳細 |http://127.0.0.1:8000/broadcaster/[broadcasterId]/ | | |
-|番組一覧 |http://127.0.0.1:8000/program/ | | |
-|番組詳細 |http://127.0.0.1:8000/program/[programId]/ | | |
-|出演者一覧 |http://127.0.0.1:8000/cast/ | | |
-|出演者詳細 |http://127.0.0.1:8000/cast/[castId]/ | | |
+|画面名 |パス |開発環境 |本番環境 |備考 |
+|---|---|:---:|---|---|
+|管理サイト |admin/ |[Link](http://127.0.0.1:8000/admin/) | |ログインは`is_staff`権限が必要 |
+||||||
+|ログイン |accounts/login/ |[Link](http://127.0.0.1:8000/accounts/login/) | | |
+|ログアウト |accounts/logout/ |[Link](http://127.0.0.1:8000/accounts/logout/) | | |
+|パスワード変更 |accounts/password_change/ |[Link](http://127.0.0.1:8000/accounts/password_change/) | | |
+||||||
+|ホーム | |[Link](http://127.0.0.1:8000/) | | |
+|放送詳細 |[int:pk]/ |[Link](http://127.0.0.1:8000/1/) | |関連する何卒一覧を表示<br>自身が作成した何卒は削除可 |
+|何卒一覧 |n/ |[Link](http://127.0.0.1:8000/n/) | |自身が作成した何卒は削除可 |
+|何卒作成 |n/create/ |[Link](http://127.0.0.1:8000/n/create/) | |複数画面に分けた方がいいかも |
+|何卒修正 |n/update/ |[Link](http://127.0.0.1:8000/n/update/) | | |
+|リスナー一覧 |user/ |[Link](http://127.0.0.1:8000/user/) | | |
+|リスナー詳細 |user/[int:pk]/ |[Link](http://127.0.0.1:8000/user/1/) | | |
+||||||
+|放送局一覧 |broadcaster/ |[Link](http://127.0.0.1:8000/broadcaster/) | | |
+|放送局詳細 |broadcaster/[int:pk]/ |[Link](http://127.0.0.1:8000/broadcaster/1/) | | |
+|番組一覧 |program/ |[Link](http://127.0.0.1:8000/program/) | | |
+|番組詳細 |program/[int:pk]/ |[Link](http://127.0.0.1:8000/program/1/) | | |
+|出演者一覧 |cast/ |[Link](http://127.0.0.1:8000/cast/) | | |
+|出演者詳細 |cast/[int:pk]/ |[Link](http://127.0.0.1:8000/cast/1/) | | |
