@@ -1,5 +1,9 @@
 # 準備
 
+## Account Verification
+* 機能によっては必要
+* ここでクレジットカードを登録 → https://heroku.com/verify
+
 ## [Heroku CLI](https://devcenter.heroku.com/articles/getting-started-with-python#set-up)
 ```
 $ brew install heroku/brew/heroku
@@ -191,12 +195,23 @@ $ heroku run bash
 
 
 
+# Heroku上でユーザー作成
+
+* 最初のユーザーはコマンドで作成
+* 2人目以降は管理画面`/admin/auth/user/add/`で作成
+
+最初のユーザー作成
+```
+$ heroku run python manage.py createsuperuser
+```
+
+
 # Issue
 
 * [Herokuへのデプロイを試す #19](https://github.com/shg25/rnsite/issues/19)
-* HerokuでAccount Verificationする #23
+* [HerokuでAccount Verificationする #23](https://github.com/shg25/rnsite/issues/23)
 * デプロイ時の python manage.py collectstatic --noinput を把握する #26
-* Heroku上でユーザー作成 #27
+* [Heroku上でユーザー作成 #27](https://github.com/shg25/rnsite/issues/27)
 * 開発環境を理解する #30
 * ドメインを指定する #29
 * HTTPSにする #28
