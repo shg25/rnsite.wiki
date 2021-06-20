@@ -1,42 +1,50 @@
-# インストール
+# 準備
 
-## Heroku CLI
+## [Heroku CLI](https://devcenter.heroku.com/articles/getting-started-with-python#set-up)
 ```
 $ brew install heroku/brew/heroku
 ```
 
-## Heroku CLI のオートコンプリート
+## [ログイン](https://devcenter.heroku.com/articles/getting-started-with-python#set-up)
+```
+$ heroku login
+```
+
+## [アプリ作成](https://devcenter.heroku.com/articles/getting-started-with-python#deploy-the-app)
+```
+$ heroku create
+```
+
+## [Heroku CLI のオートコンプリート](https://devcenter.heroku.com/articles/heroku-cli-autocomplete)
+* 省略可のはず
 ```
 $ heroku autocomplete
 $ printf "$(heroku autocomplete:script bash)" >> ~/.bashrc; source ~/.bashrc
 ```
 
 
-# 準備
-
-## ログイン
-```
-$ heroku login
-```
-
-## アプリ作成
-```
-$ heroku create
-```
-
-
 # 設定ファイル
 
-## Procfile
+## [Procfile](https://devcenter.heroku.com/articles/procfile)
+* アプリを起動するために実行するコマンドを記述
 ```
 web: gunicorn [プロジェクト名].wsgi
 ```
 
-## requirements.txt
-アプリの依存関係を宣言
+## [requirements.txt](https://devcenter.heroku.com/articles/getting-started-with-python#declare-app-dependencies)
+* アプリの依存関係を宣言
+* デプロイ時にHerokuで`pip install -r`が実行されてインストールされる
+
+サンプル
 ```
+dj-database-url==0.5.0
+Django==3.1.3
+django-heroku==0.3.1
+django-widget-tweaks==1.4.8
+gunicorn==20.1.0
+pytz==2020.4
+requests==2.25.0
 ```
-→デプロイ時にHerokuで`pip install -r`が実行されてインストールされる
 
 ### ローカルで実行可能
 ついでにlistで確認
@@ -47,9 +55,21 @@ $ pip3 list
 
 # 基本操作
 
-## デプロイ
+## [デプロイ](https://devcenter.heroku.com/articles/getting-started-with-python#deploy-the-app)
 ```
 $ git push heroku main
+```
+
+## [collectstatic](https://devcenter.heroku.com/articles/django-assets)
+* デプロイ時にDjangoの場合はHerokuで`python manage.py collectstatic`が実行される
+* 色々やってみたけどエラーになって解決できなかったので、現時点では回避している
+  * ローカルでの実行はフォルダを作るといけたし、フォルダ内に更にフォルダを作ってgitkeepでいけそうな記事を見かけたけどダメ
+  * 回避しても問題は見当たらず
+  * `whitenoise`ともども、不要なら回避でいいけど理解はしたいところではある
+
+回避するには以下を環境設定に追加
+```
+$ heroku config:set DISABLE_COLLECTSTATIC=1
 ```
 
 ## 'dyno'の数を確認
@@ -69,9 +89,65 @@ $ heroku ps:scale web=1
 $ heroku open
 ```
 
-## ログを表示する（`Control+C`で停止）
+## [ログを表示する](https://devcenter.heroku.com/articles/getting-started-with-python#view-logs)
+* `Control+C`で停止
 ```
 $ heroku logs --tail
+```
+
+
+# アドオン
+
+## [アドオンをプロビジョニングする](https://devcenter.heroku.com/articles/getting-started-with-python#provision-add-ons)
+
+### [Papertrail](https://devcenter.heroku.com/articles/papertrail)というアドオンをプロビジョニングする
+* 本番では今は入れてないが、必要があれば別途追加
+```
+$ heroku addons:create papertrail
+```
+
+### アドオンを確認
+```
+$ heroku addons
+```
+
+### プロビジョニングしたPapertrailを開く
+```
+$ heroku addons:open papertrail
+```
+
+# [Heroku上でコマンドを実行](https://devcenter.heroku.com/articles/getting-started-with-python#start-a-console)
+
+例1
+```
+$ heroku run python manage.py shell
+```
+
+例2
+```
+$ heroku run bash
+```
+
+# [環境設定](https://devcenter.heroku.com/articles/config-vars)
+
+環境設定の確認
+```
+$ heroku config
+```
+
+環境設定を取得
+```
+$ heroku config:get DISABLE_COLLECTSTATIC
+```
+
+環境設定を設定
+```
+$ heroku config:set DISABLE_COLLECTSTATIC=1
+```
+
+環境設定を削除
+```
+$ heroku config:unset DISABLE_COLLECTSTATIC
 ```
 
 
