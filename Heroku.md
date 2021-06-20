@@ -25,6 +25,12 @@ $ printf "$(heroku autocomplete:script bash)" >> ~/.bashrc; source ~/.bashrc
 
 # 設定ファイル
 
+## [runtime.txt](https://devcenter.heroku.com/articles/python-runtimes)
+
+```
+python-3.9.4
+```
+
 ## [Procfile](https://devcenter.heroku.com/articles/procfile)
 * アプリを起動するために実行するコマンドを記述
 ```
@@ -52,6 +58,8 @@ requests==2.25.0
 $ pip3 install -r requirements.txt
 $ pip3 list
 ```
+
+
 
 # 基本操作
 
@@ -96,37 +104,6 @@ $ heroku logs --tail
 ```
 
 
-# アドオン
-
-## [アドオンをプロビジョニングする](https://devcenter.heroku.com/articles/getting-started-with-python#provision-add-ons)
-
-### [Papertrail](https://devcenter.heroku.com/articles/papertrail)というアドオンをプロビジョニングする
-* 本番では今は入れてないが、必要があれば別途追加
-```
-$ heroku addons:create papertrail
-```
-
-### アドオンを確認
-```
-$ heroku addons
-```
-
-### プロビジョニングしたPapertrailを開く
-```
-$ heroku addons:open papertrail
-```
-
-# [Heroku上でコマンドを実行](https://devcenter.heroku.com/articles/getting-started-with-python#start-a-console)
-
-例1
-```
-$ heroku run python manage.py shell
-```
-
-例2
-```
-$ heroku run bash
-```
 
 # [環境設定](https://devcenter.heroku.com/articles/config-vars)
 
@@ -149,6 +126,69 @@ $ heroku config:set DISABLE_COLLECTSTATIC=1
 ```
 $ heroku config:unset DISABLE_COLLECTSTATIC
 ```
+
+
+
+
+# アドオン
+
+## DB
+`Heroku Postgres`は無料でアプリのデプロイ時に自動的にプロビジョニングされている
+
+### アドオンを確認
+```
+$ heroku addons
+```
+
+### DATABASE_URLを確認
+```
+$ heroku config
+```
+
+さらに詳細を表示する`pg`コマンド
+```
+$ heroku pg
+```
+
+リモートデータベースに接続
+```
+$ heroku pg:psql
+```
+
+Django のmanage.py migrate​を実行
+```
+$ heroku run python manage.py makemigrations
+$ heroku run python manage.py migrate
+```
+
+
+## [アドオンをプロビジョニングする](https://devcenter.heroku.com/articles/getting-started-with-python#provision-add-ons)
+
+### [Papertrail](https://devcenter.heroku.com/articles/papertrail)というアドオンをプロビジョニングする
+* 本番では今は入れてないが、必要があれば別途追加
+```
+$ heroku addons:create papertrail
+```
+
+### プロビジョニングしたPapertrailを開く
+```
+$ heroku addons:open papertrail
+```
+
+
+
+# [Heroku上でコマンドを実行](https://devcenter.heroku.com/articles/getting-started-with-python#start-a-console)
+
+例1
+```
+$ heroku run python manage.py shell
+```
+
+例2
+```
+$ heroku run bash
+```
+
 
 
 # Issue
