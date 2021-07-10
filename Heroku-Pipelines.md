@@ -1,10 +1,10 @@
-| 環境 | 名称 | Githubブランチ |
-| ------------- | ------------- | ------------- |
-| Review | | 各プルリク |
-| Staging | rnsite-stg | beta |
-| Production | rnsite-prod | release |
+| 環境 | 名称 | ドメイン | Githubブランチ |
+| -- | -- | -- | -- |
+| Review | | | 各プルリク |
+| Staging | rnsite-stg | ntg.ntbr.info | beta |
+| Production | rnsite-prod | n.ntbr.info | release |
 
-※名称は変わるかも？
+- 名称は変わるかも？
 
 # 関連チケット
 
