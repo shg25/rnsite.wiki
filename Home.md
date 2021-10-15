@@ -14,3 +14,10 @@
 # UI
 
 - [CSS](https://github.com/shg25/rnsite/wiki/CSS)
+
+# pip
+
+- [pytz](https://pypi.org/project/pytz/) - タイムゾーン変換
+- [BeautifulSoup4](https://pypi.org/project/beautifulsoup4/) - WEBスクレイピング & HTMLパーサ
+- [mojimoji](https://github.com/studio-ousia/mojimoji) - 全角半角の変換
+- [URLExtract](https://pypi.org/project/urlextract/) - 文字列からURLを抽出
