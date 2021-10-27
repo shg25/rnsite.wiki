@@ -24,11 +24,14 @@ app → Overview → Heroku Postgres → Settings → Reset Database
 
 # 初期データ投入
 
-migrate実行
+## migrate実行
+
+`python manage.py makemigrations`はローカルで実行済みの想定
 ```
 python manage.py migrate
 ```
-※`python manage.py makemigrations`は不要なはず
+
+## ユーザーデータ投入
 
 superuser作成（データは別途記載）
 ```
