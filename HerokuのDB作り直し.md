@@ -49,6 +49,7 @@ python manage.py loaddata program.json
 ## 環境によってはテストデータ投入
 STG環境など
 ```
+python manage.py loaddata user.json
 python manage.py loaddata air.json
 python manage.py loaddata nanitozo.json
 ```
