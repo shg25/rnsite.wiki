@@ -1,3 +1,5 @@
+- [公開資料](https://github.com/shg25/rnsite/wiki/%E8%B3%87%E6%96%99)
+
 # 運用
 
 - [ユーザー認証](https://github.com/shg25/rnsite/wiki/%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E8%AA%8D%E8%A8%BC)
