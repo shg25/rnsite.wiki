@@ -13,6 +13,10 @@
 
 - [URLs](https://github.com/shg25/rnsite/wiki/URLs)
 
+# DB
+
+- [検索インデックス](https://github.com/shg25/rnsite/wiki/%E6%A4%9C%E7%B4%A2%E3%82%A4%E3%83%B3%E3%83%87%E3%83%83%E3%82%AF%E3%82%B9)
+
 # UI
 
 - [CSS](https://github.com/shg25/rnsite/wiki/CSS)
