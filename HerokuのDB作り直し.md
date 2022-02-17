@@ -42,6 +42,7 @@ python manage.py createsuperuser
 
 ## データ投入
 ```
+python manage.py loaddata formattedname.json
 python manage.py loaddata broadcaster.json
 python manage.py loaddata program.json
 ```
