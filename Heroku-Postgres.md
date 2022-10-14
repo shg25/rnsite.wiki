@@ -97,5 +97,16 @@ $ heroku pg:backups:url [バックアップID] --app [app名]
 
 ```
 $ pg_restore -U postgres -d [DB名] [バックアップデータのファイルパス]
-$ pg_restore -U postgres -d [nanitozo] [XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX]
+```
+
+## 自動バックアップのスケジュール設定
+
+```
+$ heroku pg:backups:schedule DATABASE_URL --at '05:00 Asia/Tokyo' --app [app名]
+```
+
+## 自動バックアップのスケジュール確認
+
+```
+$ heroku pg:backups:schedules --app [app名]
 ```
