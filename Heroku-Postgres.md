@@ -56,3 +56,46 @@ $ heroku pg:promote [新規DB名] --app rnsite-stg
 ## 参考
 https://devcenter.heroku.com/ja/articles/upgrading-heroku-postgres-databases#upgrading-with-pg-copy
 
+
+# バックアップ
+
+## バックアップ情報の確認
+
+```
+$ heroku pg:backups --app [app名]
+```
+↓ 出力サンプル
+```
+ID    Created at                 Status                               Size     Database
+────  ─────────────────────────  ───────────────────────────────────  ───────  ────────
+a017  2022-10-13 20:01:02 +0000  Completed 2022-10-13 20:01:04 +0000  78.79KB  DATABASE
+a016  2022-10-12 20:02:30 +0000  Completed 2022-10-12 20:02:33 +0000  78.79KB  DATABASE
+a015  2022-10-11 20:01:20 +0000  Completed 2022-10-11 20:01:22 +0000  78.79KB  DATABASE
+a014  2022-10-10 20:00:50 +0000  Completed 2022-10-10 20:00:52 +0000  78.79KB  DATABASE
+a013  2022-10-09 20:03:48 +0000  Completed 2022-10-09 20:03:49 +0000  78.79KB  DATABASE
+a012  2022-10-08 20:03:12 +0000  Completed 2022-10-08 20:03:18 +0000  78.79KB  DATABASE
+a011  2022-10-07 20:03:12 +0000  Completed 2022-10-07 20:03:17 +0000  78.79KB  DATABASE
+a010  2022-10-06 20:03:46 +0000  Completed 2022-10-06 20:03:47 +0000  78.79KB  DATABASE
+b001  2022-07-08 12:38:01 +0000  Completed 2022-07-08 12:38:03 +0000  78.45KB  DATABASE
+```
+
+※コンソールの「Durability」タブからでも確認可能
+
+## 手動でバックアップ作成
+
+```
+$ heroku pg:backups:capture --app [app名]
+```
+
+## バックアップがダウンロードできるURLを取得
+
+```
+$ heroku pg:backups:url [バックアップID] --app [app名]
+```
+
+## ローカルの開発環境のDBにリストアする
+
+```
+$ pg_restore -U postgres -d [DB名] [バックアップデータのファイルパス]
+$ pg_restore -U postgres -d [nanitozo] [XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX]
+```
