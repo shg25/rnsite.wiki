@@ -1,0 +1,8 @@
+- rnsite-stg
+  - Eco Dynos
+  - Heroku Postgres - Mini
+  - Papertrail - Choklad
+- rnsite-prod
+  - Hobby Dynos
+  - Heroku Postgres - Basic
+  - Papertrail - Choklad
