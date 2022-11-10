@@ -9,6 +9,7 @@
 - [Heroku](https://github.com/shg25/rnsite/wiki/Heroku)
 - [Heroku Pipelines](https://github.com/shg25/rnsite/wiki/Heroku-Pipelines)
 - [Heroku Postgres](https://github.com/shg25/rnsite/wiki/Heroku-Postgres)
+- [HerokuのDB作り直し](https://github.com/shg25/rnsite/wiki/Heroku%E3%81%AEDB%E4%BD%9C%E3%82%8A%E7%9B%B4%E3%81%97)
 
 # Django
 
