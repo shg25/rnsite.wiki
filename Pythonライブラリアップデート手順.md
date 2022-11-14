@@ -1,0 +1,17 @@
+- ローカル
+  - `pip install --upgrade pip`でpip自体をアップデート
+  - `pip list -o`でアップデート可能なパッケージを確認
+  - `requirements.txt`の中でアップデートしたいパッケージのバージョンを編集
+  - `pip install -U -r requirements.txt`でバージョンを変更したパッケージをまとめてインストール
+  - `pip check`でパッケージの依存関係を確認
+  - テスト実行→`python manage.py test --debug-mode`
+  - `python manage.py runserver`でサーバ起動
+  - エラーが出たら対応
+- リモート
+  - 上記のローカル対応を済ませたファイルズを各環境にPUSHしたら`requirements.txt`のライブラリにアップデートしてくれるはず
+  - 確認方法としてPUSH前に`heroku run --app=[環境名] bash`でログインして`pip list`でライブラリを確認
+    - `exit`してリモートPUSH後に再度ライブラリを確認する
+  - 反映されてなかったら`pip install -U -r requirements.txt`で自力で反映するとか
+    - やったことはない
+- 参考
+  - [pipでアップデートするときのコマンド pip update](https://qiita.com/HyunwookPark/items/242a8ceea656416b6da8)
