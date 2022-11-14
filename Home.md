@@ -26,6 +26,10 @@
 
 # pip
 
+## アップデート
+- [Pythonライブラリアップデート手順](https://github.com/shg25/rnsite/wiki/Python%E3%83%A9%E3%82%A4%E3%83%96%E3%83%A9%E3%83%AA%E3%82%A2%E3%83%83%E3%83%97%E3%83%87%E3%83%BC%E3%83%88%E6%89%8B%E9%A0%86)
+
+## 独自で使ってるライブラリ
 - [pytz](https://pypi.org/project/pytz/) - タイムゾーン変換
 - [BeautifulSoup4](https://pypi.org/project/beautifulsoup4/) - WEBスクレイピング & HTMLパーサ
 - [mojimoji](https://github.com/studio-ousia/mojimoji) - 全角半角の変換
