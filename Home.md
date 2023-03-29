@@ -14,6 +14,7 @@
 
 # Django
 
+- [開発環境メモ](https://github.com/shg25/rnsite/wiki/%E9%96%8B%E7%99%BA%E7%92%B0%E5%A2%83%E3%83%A1%E3%83%A2)
 - [URLs](https://github.com/shg25/rnsite/wiki/URLs)
 
 # DB
