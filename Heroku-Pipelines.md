@@ -1,10 +1,12 @@
 | 環境 | 名称 | ドメイン | Githubブランチ |
 | -- | -- | -- | -- |
 | Review | | | 各プルリク |
-| Staging | rnsite-stg | ntg.ntbr.info | beta |
-| Production | rnsite-prod | n.ntbr.info | release |
+| Staging | rnsite-stg | [rnsite-stg.herokuapp.com](https://rnsite-stg.herokuapp.com/) | beta |
+| Production | rnsite-prod | [r.ntbr.info](https://r.ntbr.info/) | release |
 
-- 名称は変わるかも？
+# 参考
+
+- https://devcenter.heroku.com/ja/articles/pipelines
 
 # 関連チケット
 
