@@ -3,6 +3,7 @@
   - Heroku Postgres - Mini
   - Papertrail - Choklad
 - rnsite-prod
-  - Hobby Dynos
+  - Basic Dynos
+    - 旧Hobby Dynos
   - Heroku Postgres - Basic
   - Papertrail - Choklad
