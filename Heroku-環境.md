@@ -1,3 +1,5 @@
+## HerokuからRailwayに移行したのでこのページは無効
+
 - rnsite-stg
   - Eco Dynos
   - Heroku Postgres - Mini
