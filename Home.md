@@ -4,12 +4,12 @@
 
 - [ユーザー認証](https://github.com/shg25/rnsite/wiki/%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E8%AA%8D%E8%A8%BC)
 
-# Heroku
+# ~~Heroku~~
 
-- [Heroku 環境](https://github.com/shg25/rnsite/wiki/Heroku-%E7%92%B0%E5%A2%83)
-- [Heroku Pipelines](https://github.com/shg25/rnsite/wiki/Heroku-Pipelines)
-- [Heroku Postgres](https://github.com/shg25/rnsite/wiki/Heroku-Postgres)
-- [HerokuのDB作り直し](https://github.com/shg25/rnsite/wiki/Heroku%E3%81%AEDB%E4%BD%9C%E3%82%8A%E7%9B%B4%E3%81%97)
+- ~~[Heroku 環境](https://github.com/shg25/rnsite/wiki/Heroku-%E7%92%B0%E5%A2%83)~~
+- ~~[Heroku Pipelines](https://github.com/shg25/rnsite/wiki/Heroku-Pipelines)~~
+- ~~[Heroku Postgres](https://github.com/shg25/rnsite/wiki/Heroku-Postgres)~~
+- ~~[HerokuのDB作り直し](https://github.com/shg25/rnsite/wiki/Heroku%E3%81%AEDB%E4%BD%9C%E3%82%8A%E7%9B%B4%E3%81%97)~~
 
 # Django
 
