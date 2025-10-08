@@ -1,3 +1,5 @@
+# ！！HerokuからRailwayに移行したのでこのページは無効！！
+
 # インストール手順
 - Heroku Postgresのページにアクセス
   - https://elements.heroku.com/addons/heroku-postgresql
